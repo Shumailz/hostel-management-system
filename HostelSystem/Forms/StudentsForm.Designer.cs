@@ -1,0 +1,308 @@
+namespace HostelSystem
+{
+    partial class StudentsForm
+    {
+        private System.ComponentModel.IContainer components = null;
+
+        protected override void Dispose(bool disposing)
+        {
+            if (disposing && (components != null))
+            {
+                components.Dispose();
+            }
+            base.Dispose(disposing);
+        }
+
+        private void InitializeComponent()
+        {
+            this.lblTitle = new System.Windows.Forms.Label();
+            this.lblName = new System.Windows.Forms.Label();
+            this.txtName = new System.Windows.Forms.TextBox();
+            this.lblRoll = new System.Windows.Forms.Label();
+            this.txtRoll = new System.Windows.Forms.TextBox();
+            this.lblSem = new System.Windows.Forms.Label();
+            this.txtSem = new System.Windows.Forms.TextBox();
+            this.lblMatric = new System.Windows.Forms.Label();
+            this.txtMatric = new System.Windows.Forms.TextBox();
+            this.lblFsc = new System.Windows.Forms.Label();
+            this.txtFsc = new System.Windows.Forms.TextBox();
+            this.lblEcat = new System.Windows.Forms.Label();
+            this.txtEcat = new System.Windows.Forms.TextBox();
+            this.lblGpa = new System.Windows.Forms.Label();
+            this.txtGpa = new System.Windows.Forms.TextBox();
+            this.lblPref = new System.Windows.Forms.Label();
+            this.cmbPref = new System.Windows.Forms.ComboBox();
+            this.lblMess = new System.Windows.Forms.Label();
+            this.cmbMess = new System.Windows.Forms.ComboBox();
+            this.dgvStudents = new System.Windows.Forms.DataGridView();
+            this.colRoll = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.colName = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.colSem = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.colMerit = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.colRoom = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.colBill = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.btnAdd = new System.Windows.Forms.Button();
+            this.btnUpdate = new System.Windows.Forms.Button();
+            this.btnDelete = new System.Windows.Forms.Button();
+            this.btnClear = new System.Windows.Forms.Button();
+            this.lblMessage = new System.Windows.Forms.Label();
+            ((System.ComponentModel.ISupportInitialize)(this.dgvStudents)).BeginInit();
+            this.SuspendLayout();
+            this.lblTitle.AutoSize = true;
+            this.lblTitle.Font = new System.Drawing.Font("Segoe UI", 14F, System.Drawing.FontStyle.Bold);
+            this.lblTitle.Location = new System.Drawing.Point(12, 12);
+            this.lblTitle.Name = "lblTitle";
+            this.lblTitle.Size = new System.Drawing.Size(110, 25);
+            this.lblTitle.TabIndex = 0;
+            this.lblTitle.Text = "STUDENTS";
+            this.lblName.AutoSize = true;
+            this.lblName.Location = new System.Drawing.Point(12, 48);
+            this.lblName.Name = "lblName";
+            this.lblName.Size = new System.Drawing.Size(42, 15);
+            this.lblName.TabIndex = 1;
+            this.lblName.Text = "Name:";
+            this.txtName.Location = new System.Drawing.Point(105, 45);
+            this.txtName.Name = "txtName";
+            this.txtName.Size = new System.Drawing.Size(130, 23);
+            this.txtName.TabIndex = 2;
+            this.lblRoll.AutoSize = true;
+            this.lblRoll.Location = new System.Drawing.Point(12, 76);
+            this.lblRoll.Name = "lblRoll";
+            this.lblRoll.Size = new System.Drawing.Size(34, 15);
+            this.lblRoll.TabIndex = 3;
+            this.lblRoll.Text = "Roll:";
+            this.txtRoll.Location = new System.Drawing.Point(105, 73);
+            this.txtRoll.Name = "txtRoll";
+            this.txtRoll.Size = new System.Drawing.Size(130, 23);
+            this.txtRoll.TabIndex = 4;
+            this.lblSem.AutoSize = true;
+            this.lblSem.Location = new System.Drawing.Point(12, 104);
+            this.lblSem.Name = "lblSem";
+            this.lblSem.Size = new System.Drawing.Size(64, 15);
+            this.lblSem.TabIndex = 5;
+            this.lblSem.Text = "Sem (1-8):";
+            this.txtSem.Location = new System.Drawing.Point(105, 101);
+            this.txtSem.Name = "txtSem";
+            this.txtSem.Size = new System.Drawing.Size(130, 23);
+            this.txtSem.TabIndex = 6;
+            this.lblMatric.AutoSize = true;
+            this.lblMatric.Location = new System.Drawing.Point(12, 132);
+            this.lblMatric.Name = "lblMatric";
+            this.lblMatric.Size = new System.Drawing.Size(87, 15);
+            this.lblMatric.TabIndex = 7;
+            this.lblMatric.Text = "Matric (/1100):";
+            this.txtMatric.Location = new System.Drawing.Point(105, 129);
+            this.txtMatric.Name = "txtMatric";
+            this.txtMatric.Size = new System.Drawing.Size(130, 23);
+            this.txtMatric.TabIndex = 8;
+            this.lblFsc.AutoSize = true;
+            this.lblFsc.Location = new System.Drawing.Point(12, 160);
+            this.lblFsc.Name = "lblFsc";
+            this.lblFsc.Size = new System.Drawing.Size(70, 15);
+            this.lblFsc.TabIndex = 9;
+            this.lblFsc.Text = "FSc (/1100):";
+            this.txtFsc.Location = new System.Drawing.Point(105, 157);
+            this.txtFsc.Name = "txtFsc";
+            this.txtFsc.Size = new System.Drawing.Size(130, 23);
+            this.txtFsc.TabIndex = 10;
+            this.lblEcat.AutoSize = true;
+            this.lblEcat.Location = new System.Drawing.Point(12, 188);
+            this.lblEcat.Name = "lblEcat";
+            this.lblEcat.Size = new System.Drawing.Size(72, 15);
+            this.lblEcat.TabIndex = 11;
+            this.lblEcat.Text = "ECAT (/400):";
+            this.txtEcat.Location = new System.Drawing.Point(105, 185);
+            this.txtEcat.Name = "txtEcat";
+            this.txtEcat.Size = new System.Drawing.Size(130, 23);
+            this.txtEcat.TabIndex = 12;
+            this.lblGpa.AutoSize = true;
+            this.lblGpa.Location = new System.Drawing.Point(12, 216);
+            this.lblGpa.Name = "lblGpa";
+            this.lblGpa.Size = new System.Drawing.Size(66, 15);
+            this.lblGpa.TabIndex = 13;
+            this.lblGpa.Text = "GPA (/4.0):";
+            this.txtGpa.Location = new System.Drawing.Point(105, 213);
+            this.txtGpa.Name = "txtGpa";
+            this.txtGpa.Size = new System.Drawing.Size(130, 23);
+            this.txtGpa.TabIndex = 14;
+            this.lblPref.AutoSize = true;
+            this.lblPref.Location = new System.Drawing.Point(12, 244);
+            this.lblPref.Name = "lblPref";
+            this.lblPref.Size = new System.Drawing.Size(89, 15);
+            this.lblPref.TabIndex = 15;
+            this.lblPref.Text = "Room pref (1-3):";
+            this.cmbPref.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
+            this.cmbPref.Items.AddRange(new object[] {
+            "1",
+            "2",
+            "3"});
+            this.cmbPref.Location = new System.Drawing.Point(105, 241);
+            this.cmbPref.Name = "cmbPref";
+            this.cmbPref.Size = new System.Drawing.Size(130, 23);
+            this.cmbPref.TabIndex = 16;
+            this.lblMess.AutoSize = true;
+            this.lblMess.Location = new System.Drawing.Point(12, 272);
+            this.lblMess.Name = "lblMess";
+            this.lblMess.Size = new System.Drawing.Size(61, 15);
+            this.lblMess.TabIndex = 17;
+            this.lblMess.Text = "Mess plan:";
+            this.cmbMess.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
+            this.cmbMess.Items.AddRange(new object[] {
+            "Basic (Rs 9000)",
+            "Full (Rs 13500)"});
+            this.cmbMess.Location = new System.Drawing.Point(105, 269);
+            this.cmbMess.Name = "cmbMess";
+            this.cmbMess.Size = new System.Drawing.Size(130, 23);
+            this.cmbMess.TabIndex = 18;
+            this.dgvStudents.AllowUserToAddRows = false;
+            this.dgvStudents.AutoGenerateColumns = false;
+            this.dgvStudents.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            this.dgvStudents.Columns.AddRange(new System.Windows.Forms.DataGridViewColumn[] {
+            this.colRoll,
+            this.colName,
+            this.colSem,
+            this.colMerit,
+            this.colRoom,
+            this.colBill});
+            this.dgvStudents.Location = new System.Drawing.Point(430, 45);
+            this.dgvStudents.MultiSelect = false;
+            this.dgvStudents.Name = "dgvStudents";
+            this.dgvStudents.ReadOnly = true;
+            this.dgvStudents.RowHeadersVisible = false;
+            this.dgvStudents.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.FullRowSelect;
+            this.dgvStudents.Size = new System.Drawing.Size(418, 295);
+            this.dgvStudents.TabIndex = 19;
+            this.dgvStudents.CellClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.dgvStudents_CellClick);
+            this.colRoll.DataPropertyName = "roll";
+            this.colRoll.HeaderText = "Roll";
+            this.colRoll.Name = "colRoll";
+            this.colRoll.ReadOnly = true;
+            this.colRoll.Width = 55;
+            this.colName.DataPropertyName = "name";
+            this.colName.HeaderText = "Name";
+            this.colName.Name = "colName";
+            this.colName.ReadOnly = true;
+            this.colName.Width = 90;
+            this.colSem.DataPropertyName = "sem";
+            this.colSem.HeaderText = "Sem";
+            this.colSem.Name = "colSem";
+            this.colSem.ReadOnly = true;
+            this.colSem.Width = 45;
+            this.colMerit.DataPropertyName = "merit";
+            this.colMerit.HeaderText = "Merit %";
+            this.colMerit.Name = "colMerit";
+            this.colMerit.ReadOnly = true;
+            this.colMerit.Width = 60;
+            this.colRoom.DataPropertyName = "room";
+            this.colRoom.HeaderText = "Room";
+            this.colRoom.Name = "colRoom";
+            this.colRoom.ReadOnly = true;
+            this.colRoom.Width = 100;
+            this.colBill.DataPropertyName = "bill";
+            this.colBill.HeaderText = "Total Bill";
+            this.colBill.Name = "colBill";
+            this.colBill.ReadOnly = true;
+            this.colBill.Width = 65;
+            this.btnAdd.Location = new System.Drawing.Point(12, 305);
+            this.btnAdd.Name = "btnAdd";
+            this.btnAdd.Size = new System.Drawing.Size(95, 32);
+            this.btnAdd.TabIndex = 20;
+            this.btnAdd.Text = "Add";
+            this.btnAdd.UseVisualStyleBackColor = true;
+            this.btnAdd.Click += new System.EventHandler(this.btnAdd_Click);
+            this.btnUpdate.Location = new System.Drawing.Point(115, 305);
+            this.btnUpdate.Name = "btnUpdate";
+            this.btnUpdate.Size = new System.Drawing.Size(95, 32);
+            this.btnUpdate.TabIndex = 21;
+            this.btnUpdate.Text = "Update";
+            this.btnUpdate.UseVisualStyleBackColor = true;
+            this.btnUpdate.Click += new System.EventHandler(this.btnUpdate_Click);
+            this.btnDelete.Location = new System.Drawing.Point(218, 305);
+            this.btnDelete.Name = "btnDelete";
+            this.btnDelete.Size = new System.Drawing.Size(95, 32);
+            this.btnDelete.TabIndex = 22;
+            this.btnDelete.Text = "Delete";
+            this.btnDelete.UseVisualStyleBackColor = true;
+            this.btnDelete.Click += new System.EventHandler(this.btnDelete_Click);
+            this.btnClear.Location = new System.Drawing.Point(321, 305);
+            this.btnClear.Name = "btnClear";
+            this.btnClear.Size = new System.Drawing.Size(95, 32);
+            this.btnClear.TabIndex = 23;
+            this.btnClear.Text = "Clear";
+            this.btnClear.UseVisualStyleBackColor = true;
+            this.btnClear.Click += new System.EventHandler(this.btnClear_Click);
+            this.lblMessage.AutoSize = true;
+            this.lblMessage.Location = new System.Drawing.Point(12, 355);
+            this.lblMessage.Name = "lblMessage";
+            this.lblMessage.Size = new System.Drawing.Size(0, 15);
+            this.lblMessage.TabIndex = 24;
+            this.AutoScaleDimensions = new System.Drawing.SizeF(7F, 15F);
+            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+            this.ClientSize = new System.Drawing.Size(860, 420);
+            this.Controls.Add(this.lblMessage);
+            this.Controls.Add(this.btnClear);
+            this.Controls.Add(this.btnDelete);
+            this.Controls.Add(this.btnUpdate);
+            this.Controls.Add(this.btnAdd);
+            this.Controls.Add(this.dgvStudents);
+            this.Controls.Add(this.cmbMess);
+            this.Controls.Add(this.lblMess);
+            this.Controls.Add(this.cmbPref);
+            this.Controls.Add(this.lblPref);
+            this.Controls.Add(this.txtGpa);
+            this.Controls.Add(this.lblGpa);
+            this.Controls.Add(this.txtEcat);
+            this.Controls.Add(this.lblEcat);
+            this.Controls.Add(this.txtFsc);
+            this.Controls.Add(this.lblFsc);
+            this.Controls.Add(this.txtMatric);
+            this.Controls.Add(this.lblMatric);
+            this.Controls.Add(this.txtSem);
+            this.Controls.Add(this.lblSem);
+            this.Controls.Add(this.txtRoll);
+            this.Controls.Add(this.lblRoll);
+            this.Controls.Add(this.txtName);
+            this.Controls.Add(this.lblName);
+            this.Controls.Add(this.lblTitle);
+            this.Name = "StudentsForm";
+            this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
+            this.Text = "Students";
+            this.Load += new System.EventHandler(this.StudentsForm_Load);
+            ((System.ComponentModel.ISupportInitialize)(this.dgvStudents)).EndInit();
+            this.ResumeLayout(false);
+            this.PerformLayout();
+        }
+
+        private System.Windows.Forms.Label lblTitle;
+        private System.Windows.Forms.Label lblName;
+        private System.Windows.Forms.TextBox txtName;
+        private System.Windows.Forms.Label lblRoll;
+        private System.Windows.Forms.TextBox txtRoll;
+        private System.Windows.Forms.Label lblSem;
+        private System.Windows.Forms.TextBox txtSem;
+        private System.Windows.Forms.Label lblMatric;
+        private System.Windows.Forms.TextBox txtMatric;
+        private System.Windows.Forms.Label lblFsc;
+        private System.Windows.Forms.TextBox txtFsc;
+        private System.Windows.Forms.Label lblEcat;
+        private System.Windows.Forms.TextBox txtEcat;
+        private System.Windows.Forms.Label lblGpa;
+        private System.Windows.Forms.TextBox txtGpa;
+        private System.Windows.Forms.Label lblPref;
+        private System.Windows.Forms.ComboBox cmbPref;
+        private System.Windows.Forms.Label lblMess;
+        private System.Windows.Forms.ComboBox cmbMess;
+        private System.Windows.Forms.DataGridView dgvStudents;
+        private System.Windows.Forms.DataGridViewTextBoxColumn colRoll;
+        private System.Windows.Forms.DataGridViewTextBoxColumn colName;
+        private System.Windows.Forms.DataGridViewTextBoxColumn colSem;
+        private System.Windows.Forms.DataGridViewTextBoxColumn colMerit;
+        private System.Windows.Forms.DataGridViewTextBoxColumn colRoom;
+        private System.Windows.Forms.DataGridViewTextBoxColumn colBill;
+        private System.Windows.Forms.Button btnAdd;
+        private System.Windows.Forms.Button btnUpdate;
+        private System.Windows.Forms.Button btnDelete;
+        private System.Windows.Forms.Button btnClear;
+        private System.Windows.Forms.Label lblMessage;
+    }
+}
